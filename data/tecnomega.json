@@ -1,0 +1,50 @@
+{
+  "clientes": [
+    { "cedula": "1712345678", "nombres": "Carlos Mendoza", "email": "carlos.mendoza@gmail.com", "telefono": "0991234567", "edad": 28, "genero": "M" },
+    { "cedula": "1723456789", "nombres": "Maria Fernandez", "email": "maria.fernandez@hotmail.com", "telefono": "0982345678", "edad": 35, "genero": "F" },
+    { "cedula": "1734567890", "nombres": "Juan Perez", "email": "juan.perez@yahoo.com", "telefono": "0973456789", "edad": 42, "genero": "M" },
+    { "cedula": "1745678901", "nombres": "Ana Rodriguez", "email": "ana.rodriguez@gmail.com", "telefono": "0964567890", "edad": 25, "genero": "F" },
+    { "cedula": "1756789012", "nombres": "Luis Garcia", "email": "luis.garcia@outlook.com", "telefono": "0955678901", "edad": 31, "genero": "M" },
+    { "cedula": "1767890123", "nombres": "Sofia Martinez", "email": "sofia.martinez@gmail.com", "telefono": "0946789012", "edad": 29, "genero": "F" },
+    { "cedula": "1778901234", "nombres": "Pedro Sanchez", "email": "pedro.sanchez@hotmail.com", "telefono": "0937890123", "edad": 38, "genero": "M" },
+    { "cedula": "1789012345", "nombres": "Laura Torres", "email": "laura.torres@gmail.com", "telefono": "0928901234", "edad": 26, "genero": "F" },
+    { "cedula": "1790123456", "nombres": "Diego Ramirez", "email": "diego.ramirez@yahoo.com", "telefono": "0919012345", "edad": 33, "genero": "M" },
+    { "cedula": "1701234567", "nombres": "Carmen Lopez", "email": "carmen.lopez@gmail.com", "telefono": "0900123456", "edad": 45, "genero": "F" }
+  ],
+  "productos": [
+    { "codigo": "PROD001", "nombre": "Laptop HP Pavilion 15", "categoria": "Laptops", "precio": 899.99, "stock": 25 },
+    { "codigo": "PROD002", "nombre": "Monitor Samsung 27 4K", "categoria": "Monitores", "precio": 449.99, "stock": 40 },
+    { "codigo": "PROD003", "nombre": "Teclado Logitech MX Keys", "categoria": "Perifericos", "precio": 129.99, "stock": 100 },
+    { "codigo": "PROD004", "nombre": "Mouse Razer DeathAdder", "categoria": "Perifericos", "precio": 69.99, "stock": 150 },
+    { "codigo": "PROD005", "nombre": "SSD Samsung 1TB", "categoria": "Almacenamiento", "precio": 109.99, "stock": 80 },
+    { "codigo": "PROD006", "nombre": "RAM Corsair 16GB DDR5", "categoria": "Componentes", "precio": 89.99, "stock": 60 },
+    { "codigo": "PROD007", "nombre": "GPU NVIDIA RTX 4060", "categoria": "Componentes", "precio": 329.99, "stock": 15 },
+    { "codigo": "PROD008", "nombre": "Webcam Logitech C920", "categoria": "Perifericos", "precio": 79.99, "stock": 45 },
+    { "codigo": "PROD009", "nombre": "Audífonos Sony WH-1000XM5", "categoria": "Audio", "precio": 349.99, "stock": 30 },
+    { "codigo": "PROD010", "nombre": "Router TP-Link AX6000", "categoria": "Redes", "precio": 199.99, "stock": 35 }
+  ],
+  "pedidos": [
+    { "codigo": "PED001", "clienteId": "1712345678", "fecha": "2025-02-01", "subtotal": 1029.98, "iva": 123.60, "total": 1153.58, "estado": "entregado" },
+    { "codigo": "PED002", "clienteId": "1723456789", "fecha": "2025-02-02", "subtotal": 449.99, "iva": 54.00, "total": 503.99, "estado": "entregado" },
+    { "codigo": "PED003", "clienteId": "1734567890", "fecha": "2025-02-03", "subtotal": 199.98, "iva": 24.00, "total": 223.98, "estado": "pendiente" },
+    { "codigo": "PED004", "clienteId": "1745678901", "fecha": "2025-02-04", "subtotal": 329.99, "iva": 39.60, "total": 369.59, "estado": "procesando" },
+    { "codigo": "PED005", "clienteId": "1756789012", "fecha": "2025-02-05", "subtotal": 899.99, "iva": 108.00, "total": 1007.99, "estado": "enviado" },
+    { "codigo": "PED006", "clienteId": "1767890123", "fecha": "2025-02-05", "subtotal": 549.98, "iva": 66.00, "total": 615.98, "estado": "entregado" },
+    { "codigo": "PED007", "clienteId": "1778901234", "fecha": "2025-02-06", "subtotal": 179.98, "iva": 21.60, "total": 201.58, "estado": "pendiente" },
+    { "codigo": "PED008", "clienteId": "1789012345", "fecha": "2025-02-06", "subtotal": 89.99, "iva": 10.80, "total": 100.79, "estado": "procesando" },
+    { "codigo": "PED009", "clienteId": "1790123456", "fecha": "2025-02-06", "subtotal": 679.98, "iva": 81.60, "total": 761.58, "estado": "enviado" },
+    { "codigo": "PED010", "clienteId": "1701234567", "fecha": "2025-02-06", "subtotal": 1249.98, "iva": 150.00, "total": 1399.98, "estado": "pendiente" }
+  ],
+  "detalle_pedido": [
+    { "codigo": "DET001", "pedidoId": "PED001", "productoId": "PROD001", "cantidad": 1, "detalle": "Laptop HP Pavilion 15 - Color Negro", "precioUnit": 899.99 },
+    { "codigo": "DET002", "pedidoId": "PED001", "productoId": "PROD003", "cantidad": 1, "detalle": "Teclado Logitech MX Keys - Español", "precioUnit": 129.99 },
+    { "codigo": "DET003", "pedidoId": "PED002", "productoId": "PROD002", "cantidad": 1, "detalle": "Monitor Samsung 27 4K - Con soporte VESA", "precioUnit": 449.99 },
+    { "codigo": "DET004", "pedidoId": "PED003", "productoId": "PROD004", "cantidad": 2, "detalle": "Mouse Razer DeathAdder - Pack x2", "precioUnit": 69.99 },
+    { "codigo": "DET005", "pedidoId": "PED004", "productoId": "PROD007", "cantidad": 1, "detalle": "GPU NVIDIA RTX 4060 - Nueva generacion", "precioUnit": 329.99 },
+    { "codigo": "DET006", "pedidoId": "PED005", "productoId": "PROD001", "cantidad": 1, "detalle": "Laptop HP Pavilion 15 - Color Plata", "precioUnit": 899.99 },
+    { "codigo": "DET007", "pedidoId": "PED006", "productoId": "PROD009", "cantidad": 1, "detalle": "Audifonos Sony WH-1000XM5 - Negro", "precioUnit": 349.99 },
+    { "codigo": "DET008", "pedidoId": "PED006", "productoId": "PROD010", "cantidad": 1, "detalle": "Router TP-Link AX6000 - WiFi 6", "precioUnit": 199.99 },
+    { "codigo": "DET009", "pedidoId": "PED007", "productoId": "PROD006", "cantidad": 2, "detalle": "RAM Corsair 16GB DDR5 - Kit 32GB", "precioUnit": 89.99 },
+    { "codigo": "DET010", "pedidoId": "PED008", "productoId": "PROD006", "cantidad": 1, "detalle": "RAM Corsair 16GB DDR5 - Individual", "precioUnit": 89.99 }
+  ]
+}
